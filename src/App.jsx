@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
+import { Analytics } from '@vercel/analytics/react'
 import Background from './components/Background.jsx'
 import Landing from './pages/Landing.jsx'
 import Gender from './pages/Gender.jsx'
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AnimatePresence>
+      <Analytics />
     </>
   )
 }
